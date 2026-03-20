@@ -1,0 +1,35 @@
+# Data — large files, never committed
+data/raw/*.csv
+data/processed/*.csv
+data/processed/*.parquet
+
+# Model artifacts
+models/*.pt
+models/*.pth
+
+# C++ build
+src/cpp/build/
+src/cpp/libtorch/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+.venv/
+venv/
+*.egg-info/
+dist/
+.pytest_cache/
+
+# Outputs
+outputs/*.png
+outputs/*.pdf
+outputs/*.json
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store

@@ -1,0 +1,72 @@
+{
+  "time_since_last_trade": {
+    "index": 0,
+    "center": 2059066.0,
+    "scale": 23237769.0
+  },
+  "time_since_last_update": {
+    "index": 1,
+    "center": 2324146.0,
+    "scale": 11676363.0
+  },
+  "spread": {
+    "index": 2,
+    "center": 0.0,
+    "scale": 1.0
+  },
+  "volumen_bid": {
+    "index": 3,
+    "center": 579095.0,
+    "scale": 466786.0
+  },
+  "volumen_off": {
+    "index": 4,
+    "center": 693394.0,
+    "scale": 470604.0
+  },
+  "imbalance": {
+    "index": 5,
+    "center": 0.0,
+    "scale": 1.0
+  },
+  "vwap_bid": {
+    "index": 6,
+    "center": 0.0,
+    "scale": 1.0
+  },
+  "vwap_offer": {
+    "index": 7,
+    "center": 0.0,
+    "scale": 1.0
+  },
+  "relative_spread": {
+    "index": 8,
+    "center": 0.0,
+    "scale": 1.0
+  },
+  "log_spread": {
+    "index": 9,
+    "center": 0.0,
+    "scale": 1.0
+  },
+  "price_imbalance": {
+    "index": 10,
+    "center": 0.0008594986053865483,
+    "scale": 0.00024764589437078707
+  },
+  "depth_ratio": {
+    "index": 11,
+    "center": -99795.0,
+    "scale": 528279.0
+  },
+  "direccion_bid": {
+    "index": 12,
+    "center": 0.0,
+    "scale": 1.0
+  },
+  "direccion_offer": {
+    "index": 13,
+    "center": 0.0,
+    "scale": 1.0
+  }
+}

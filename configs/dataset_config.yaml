@@ -1,0 +1,61 @@
+# Dataset construction parameters
+
+data:
+  raw_dir: data/raw
+  processed_dir: data/processed
+  output_filename: features.csv
+  # Which CSV files to use. Comma-separated. Relative to raw_dir.
+  # Available: AL30_1205_CI_MEP.csv, AL30_1205_CI_CCL.csv, AL30_1205_CI_PESOS.csv
+  files:
+    - AL30_1205_CI_MEP.csv
+  # Rows to skip at the start of each file (book warmup period)
+  # The book needs some events before it has meaningful state
+  warmup_events: 200
+
+features:
+  # All 15 features extracted by the Libro class
+  # mid_price is kept here for target calculation but dropped before model input
+  all_features:
+    - time_since_last_trade
+    - time_since_last_update
+    - mid_price
+    - spread
+    - volumen_bid
+    - volumen_off
+    - imbalance
+    - vwap_bid
+    - vwap_offer
+    - relative_spread
+    - log_spread
+    - price_imbalance
+    - depth_ratio
+    - direccion_bid
+    - direccion_offer
+  # Features actually used as model input (mid_price excluded)
+  model_features:
+    - time_since_last_trade
+    - time_since_last_update
+    - spread
+    - volumen_bid
+    - volumen_off
+    - imbalance
+    - vwap_bid
+    - vwap_offer
+    - relative_spread
+    - log_spread
+    - price_imbalance
+    - depth_ratio
+    - direccion_bid
+    - direccion_offer
+
+target:
+  # Log return of mid_price over a forward window of h events
+  # log(mid_price[t+h] / mid_price[t])
+  lookahead: 40
+  column: log_return
+
+split:
+  # Strictly temporal split — no shuffle
+  train: 0.70
+  val: 0.15
+  test: 0.15

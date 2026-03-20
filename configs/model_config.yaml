@@ -1,0 +1,24 @@
+# Model and training hyperparameters
+
+model:
+  type: gru
+  input_size: 14        # number of features (mid_price excluded)
+  hidden_size: 64
+  num_layers: 2
+  dropout: 0.1          # applied between layers (ignored if num_layers=1)
+  output_size: 1
+
+training:
+  seq_len: 50           # timesteps per input sequence
+  batch_size: 256       # use larger batch for faster training; online inference uses seq_len buffer
+  learning_rate: 0.001
+  epochs: 10
+  seed: 42
+  # Save a checkpoint whenever val_loss improves
+  checkpoint_dir: models/
+  best_model_name: best_model.pt
+
+inference:
+  seq_len: 50           # must match training seq_len
+  # Path to scaler params used during dataset construction
+  scaler_params: configs/scaler_params.json
